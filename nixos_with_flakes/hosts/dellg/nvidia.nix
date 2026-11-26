@@ -19,10 +19,10 @@ in
 
   # Fix systemd modprobe early call at boot - spam message, may be solved
   # The unit calls "modprobe" directly; on NixOS modprobe is provided by pkgs.kmod.
-  systemd.services."modprobe@" = {
-    overrideStrategy = "asDropin";
-    serviceConfig.ExecSearchPath = "${pkgs.kmod}/bin";
-  };
+  # systemd.services."modprobe@" = {
+  #   overrideStrategy = "asDropin";
+  #   serviceConfig.ExecSearchPath = "${pkgs.kmod}/bin";
+  # };
 
   # also QT and other nvidia should be removed (or fixed) one day
 
