@@ -18,7 +18,8 @@
     enable = true;
 
     registries = {
-      search = [
+
+      settings."unqualified-search-registries" = [
         "docker.io"    # Docker Hub - searches here first
         "quay.io"      # Red Hat's registry
         "ghcr.io"      # GitHub Container Registry
