@@ -14,6 +14,7 @@
     enable = true;
     package = pkgs.espanso-wayland;
   };
+  systemd.user.services.espanso.after = [ "plasma-plasmashell.service" ];
 
   # enable firmware updates
   services.fwupd.enable = true; # sudo fwupdmgr refresh | sudo fwupdmgr get-updates | sudo fwupdmgr update
